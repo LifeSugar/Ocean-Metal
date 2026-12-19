@@ -1,0 +1,6 @@
+*.coast binary
+*.mlmodel binary
+*.bin binary
+*.icns binary
+*.metal linguist-language=Metal
+Documentation/** linguist-documentation

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+ <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+ <key>CFBundleDisplayName</key><string>Ocean</string>
+ <key>CFBundleName</key><string>Ocean</string>
+ <key>CFBundleIdentifier</key><string>lab.ocean.BaliShore</string>
+ <key>CFBundleShortVersionString</key><string>1.0</string>
+ <key>CFBundleVersion</key><string>1</string>
+ <key>CFBundleExecutable</key><string>Ocean</string>
+ <key>CFBundlePackageType</key><string>APPL</string>
+ <key>LSMinimumSystemVersion</key><string>26.0</string>
+ <key>CFBundleIconFile</key><string>Ocean.icns</string>
+ <key>NSPrincipalClass</key><string>NSApplication</string>
+ <key>NSHighResolutionCapable</key><true/>
+ <key>NSSupportsAutomaticGraphicsSwitching</key><true/>
+ <key>NSApplicationSupportsSecureRestorableState</key><false/>
+ <key>NSHighResolutionMagnifyAllowed</key><true/>
+</dict></plist>
